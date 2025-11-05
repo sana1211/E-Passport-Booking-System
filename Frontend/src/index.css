@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@media print {
+    /* Hide header/footer/nav; most content is already simple */
+    header, footer, nav, .no-print { display: none !important; }
+    /* Ensure the card takes full width on print */
+    .print\:block { display: block !important; }
+    body { background: white !important; }
+  }
